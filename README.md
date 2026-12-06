@@ -2,7 +2,7 @@
 
 A Procure-to-Pay (P2P) analytics project built with Excel, Power BI and DAX, using a simulated SAP-style procurement dataset for a fictional manufacturing company.
 
-**Created by Anwita Kunde**  |  [View the presentation](06_Presentation/Delta_P2P_Analytics_Anwita_Kunde.pptx)  |  [Business analysis report](04_Business_Analysis_Report/Business_Analysis_Report.md)
+**Created by Anwita Kunde**  |  [View the presentation](06_Presentation/Delta_Manufacturing_P2P_Analysis.pptx)  |  [Business analysis report](04_Business_Analysis_Report/Business_Analysis_Report.md)
 
 ![Delta Manufacturing P2P Dashboard](05_Screenshots/Delta_P2P_Dashboard.png)
 
