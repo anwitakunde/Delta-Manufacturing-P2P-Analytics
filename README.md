@@ -77,6 +77,10 @@ These are illustrative results from the simulated dataset and should be interpre
 - Procurement spend by supplier
 - Interactive supplier, material and payment-status filters
 
+## Dashboard Preview
+
+![Delta Manufacturing P2P Dashboard](05_Screenshots/Delta_P2P_Dashboard.png)
+
 ## Business Insights
 
 The dashboard helps investigate:
