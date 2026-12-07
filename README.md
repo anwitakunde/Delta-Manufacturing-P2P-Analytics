@@ -372,3 +372,23 @@ It also showed me that analytics is about more than building a dashboard. It nee
 **Focus areas:** Procurement analytics, supplier performance, invoice verification, accounts payable, data quality
 
 *This is an independent educational portfolio project using fictional data. No live SAP system, confidential company information or real business transactions were used.*
+
+
+---
+
+## Copyright & Intellectual Property
+
+© 2026 Anwita Kunde. All Rights Reserved.
+
+This SAP Procure-to-Pay Analytics project is an original portfolio project developed by the author.
+
+The project includes original documentation, dashboard designs, analytical models, DAX calculations, data-cleaning processes and supporting materials.
+
+This repository is provided for portfolio demonstration, educational viewing and recruitment evaluation.
+
+No permission is granted to reproduce, redistribute, republish or commercially use this project or its original components without prior written authorization from the author.
+
+**Author:** Anwita Kunde  
+**Project:** SAP Procure-to-Pay Analytics – Delta Manufacturing GmbH  
+**Year:** 2026
+
